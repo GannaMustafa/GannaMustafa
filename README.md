@@ -42,18 +42,7 @@
 
 ### Frameworks & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode"
-       height="48" />
-
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B"
-       height="48" width="48" alt="Streamlit" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
-       height="48" width="48" alt="Oracle" />
-</p>
-
-
+<p align="left"><img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode" height="48" alt="Flutter, Unity, Git, GitHub and VS Code" /><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" width="48" alt="Streamlit" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="48" width="48" alt="Oracle" /></p>
 
 
 
