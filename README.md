@@ -40,15 +40,18 @@
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,php,dart,sql" />
 </p>
 
-
 ### Frameworks & Tools
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,unity,oracle,git,github,vscode" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg"
-       height="48"
-       width="48"
-       alt="Streamlit" />
+  <img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode,streamlit" height="48" />
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
+    height="48"
+    width="48"
+    alt="Oracle"
+  />
 </p>
+
 
 
 
