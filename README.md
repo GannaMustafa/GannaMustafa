@@ -42,14 +42,14 @@
 
 
 ### Frameworks & Tools
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=flutter,unity,oracle,git,github,vscode" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg"
        height="48"
        width="48"
        alt="Streamlit" />
 </p>
+
 
 
 
