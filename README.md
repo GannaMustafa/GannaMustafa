@@ -32,25 +32,27 @@
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Languages & Technologies
 
 ### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,cs,sql" />
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,dart,sql" />
 </p>
 
-### Frameworks & Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=streamlit,unity,git,github,vscode" />
+### Frameworks & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,streamlit,unity,git,github,vscode" />
 </p>
 
 ### Areas of Interest
 
-- Software Engineering
+- Software Development
 - Artificial Intelligence
 - Web Development
-- Mobile Application Development
-- Database Design & Management
+- Mobile Development
+- Database Systems
 - Game Development
 
 ---
@@ -87,22 +89,20 @@ A Unity-based game development repository to learn Advanced technologies in.
 
 ---
 
+
 ## 📊 GitHub Overview
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=GannaMustafa&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=GannaMustafa&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GannaMustafa&theme=tokyonight"
+    width="95%"
   />
 </p>
 
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=GannaMustafa&theme=tokyonight&hide_border=true"
+    width="95%"
   />
 </p>
 
