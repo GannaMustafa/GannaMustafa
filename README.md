@@ -43,8 +43,10 @@
 ### Frameworks & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,streamlit,unity,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
+
 
 ### Areas of Interest
 
