@@ -41,33 +41,16 @@
 </p>
 
 
+
 ### Frameworks & Tools
 
-<table>
-  <tr>
-    <td align="center" width="65">
-      <img src="https://skillicons.dev/icons?i=flutter" width="48" alt="Flutter"/>
-    </td>
-    <td align="center" width="65">
-      <img src="https://skillicons.dev/icons?i=unity" width="48" alt="Unity"/>
-    </td>
-    <td align="center" width="65">
-      <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/>
-    </td>
-    <td align="center" width="65">
-      <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/>
-    </td>
-    <td align="center" width="65">
-      <img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"/>
-    </td>
-    <td align="center" width="65">
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48" alt="Streamlit"/>
-    </td>
-    <td align="center" width="65">
-      <img src="https://cdn.simpleicons.org/oracle/F80000" width="48" height="48" alt="Oracle"/>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg"
+       height="48"
+       width="48"
+       alt="Streamlit" />
+</p>
 
 
 
