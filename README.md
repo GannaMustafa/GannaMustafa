@@ -44,8 +44,12 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter,unity,git,github,vscode" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg"
+       height="48"
+       width="48"
+       alt="Streamlit" />
 </p>
+
 
 
 ### Areas of Interest
